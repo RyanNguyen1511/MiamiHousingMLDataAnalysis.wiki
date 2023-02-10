@@ -1,7 +1,10 @@
 Welcome to the MiamiHousingMLDataAnalysis wiki!
 # Dataset Information:
+
 Dataset name: Miami Housing 2016
+
 Dataset link: http://bit.ly/3VbwCaA
+
 Publish date: June 16 2022
 Author: Leo Grin
 Data supplier: Steven C. Bourass.
